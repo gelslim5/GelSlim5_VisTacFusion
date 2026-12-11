@@ -150,8 +150,3 @@ docs/DATASET.md         dataset layout, units and label conventions
   year   = {2026}
 }
 ```
-
-## License
-
-Code, hardware design files, dataset and checkpoints: CC BY-NC 4.0 (non-commercial use only;
-see `LICENSE`). Third-party encoder weights keep their own licences.
