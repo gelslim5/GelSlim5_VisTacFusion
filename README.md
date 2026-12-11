@@ -153,5 +153,5 @@ docs/DATASET.md         dataset layout, units and label conventions
 
 ## License
 
-Code: MIT (see `LICENSE`). Dataset and checkpoints: CC BY 4.0. Third-party encoder weights
-keep their own licences.
+Code, hardware design files, dataset and checkpoints: CC BY-NC 4.0 (non-commercial use only;
+see `LICENSE`). Third-party encoder weights keep their own licences.

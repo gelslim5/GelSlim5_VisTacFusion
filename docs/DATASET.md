@@ -96,4 +96,4 @@ The Hugging Face repo stores one tarball per object (`real/<object>.tar`, `sim/<
 
 ## License
 
-CC BY 4.0.
+CC BY-NC 4.0 (non-commercial use only): https://creativecommons.org/licenses/by-nc/4.0/
