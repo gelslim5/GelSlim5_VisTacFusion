@@ -143,10 +143,11 @@ docs/DATASET.md         dataset layout, units and label conventions
 ## Citation
 
 ```bibtex
-@article{gelslim5,
-  title   = {GelSlim 5.0: Unifying Vision and Touch with a Single Fingertip Camera},
-  note    = {Under review},
-  year    = {2026}
+@misc{gelslim5,
+  title  = {GelSlim 5.0: Unifying Vision and Touch with a Single Fingertip Camera},
+  author = {Anonymous},
+  note   = {Under review},
+  year   = {2026}
 }
 ```
 
